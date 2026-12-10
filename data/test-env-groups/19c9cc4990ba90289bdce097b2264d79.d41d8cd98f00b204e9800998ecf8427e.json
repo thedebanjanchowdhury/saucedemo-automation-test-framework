@@ -1,1 +1,1 @@
-{"id":"19c9cc4990ba90289bdce097b2264d79.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.regressionTests.LoginRegressionTests.loginFlowWithWrongUsername","name":"Login with wrong username","status":"passed","testResultsByEnv":{"default":"7056d7db439ebf2e4c195666f3a0b728"}}
+{"id":"19c9cc4990ba90289bdce097b2264d79.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.regressionTests.LoginRegressionTests.loginFlowWithWrongUsername","name":"Login with wrong username","status":"passed","testResultsByEnv":{"default":"ad7b403c947ef3179048c015635d32be"}}
