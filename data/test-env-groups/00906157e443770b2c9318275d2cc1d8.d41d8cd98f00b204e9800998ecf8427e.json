@@ -1,1 +1,1 @@
-{"id":"00906157e443770b2c9318275d2cc1d8.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.integrationTests.LoginIntegrationTests.directInventoryPageAccess","name":"Direct inventory page access","status":"passed","testResultsByEnv":{"default":"0fe2421d4f42bb655c33ae436d9f1569"}}
+{"id":"00906157e443770b2c9318275d2cc1d8.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.integrationTests.LoginIntegrationTests.directInventoryPageAccess","name":"Direct inventory page access","status":"failed","testResultsByEnv":{"default":"78acb0de59486f8c2a6daa7b11da5e71"}}
