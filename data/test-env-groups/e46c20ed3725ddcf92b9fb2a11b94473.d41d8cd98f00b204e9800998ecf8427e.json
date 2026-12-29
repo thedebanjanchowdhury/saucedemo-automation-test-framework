@@ -1,1 +1,1 @@
-{"id":"e46c20ed3725ddcf92b9fb2a11b94473.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.smokeTests.InventorySmokeTest.inventoryPageLoadsProductCards","name":"Inventory page loads with product cards","status":"passed","testResultsByEnv":{"default":"ec2f6fc19832f0aaebd566f492d9bc9a"}}
+{"id":"e46c20ed3725ddcf92b9fb2a11b94473.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.smokeTests.InventorySmokeTest.inventoryPageLoadsProductCards","name":"Inventory page loads with product cards","status":"passed","testResultsByEnv":{"default":"2065fce6229cc9c20f4ce25e63b94ed2"}}
